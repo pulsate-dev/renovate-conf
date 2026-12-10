@@ -21,6 +21,6 @@
   },
   "devDependencies": {
     "lefthook": "^2.0.0",
-    "renovate": "^44.0.0"
+    "renovate": "^45.0.0"
   }
 }
