@@ -13,7 +13,8 @@
     "mise",
     "github-actions",
     "dockerfile",
-    "docker-compose"
+    "docker-compose",
+    "custom.jsonata"
   ],
   "reviewers": ["team:core"],
   "labels": ["T: renovate"],
