@@ -7,14 +7,6 @@
   "semanticCommitType": "chore",
   "minimumReleaseAge": "3 days",
   "timezone": "Asia/Tokyo",
-  "enabledManagers": [
-    "npm",
-    "asdf",
-    "mise",
-    "github-actions",
-    "dockerfile",
-    "docker-compose"
-  ],
   "reviewers": ["team:core"],
   "labels": ["T: renovate"],
   "extends": [
@@ -24,7 +16,6 @@
     "packages:react",
     "packages:vite"
   ],
-  "schedule": ["before 3am"],
   "rollback": {
     "autoApprove": false,
     "automerge": false,
